@@ -1,3 +1,5 @@
+Note was taken from css-tricks.com/all-about-floats
+
 **Float** is a CSS positioning property. The text will flow around the page elements with the CSS float property applied to them.
 
 ## Float vs. Absolute Positioning
