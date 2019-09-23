@@ -8,7 +8,7 @@ From the server.js,
 ```js
 app.set('views', path,join(__dirname, 'views));
 
-// var path - require('path'); needed for the 'path'
+// var path = require('path'); needed for the 'path'
 ```
 
 * Sets view engine to ejs
